@@ -1,1 +1,11 @@
 @import "tailwindcss";
+
+/* Basic page defaults */
+html {
+	scroll-behavior: smooth;
+}
+
+/* Prevent layout shift when opening mobile menu */
+body {
+	overflow-x: hidden;
+}
